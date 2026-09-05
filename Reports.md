@@ -11,5 +11,4 @@
 そのほかの資料:
 
 - [Ableton Live のプロジェクト / ファイル構成](https://github.com/dsgarage/LiveMCP/blob/develop/docs/ableton-file-structure.md) — `.als` は gzip された XML、サンプルはコピーされない、`.asd` の正体
-- [Loopcloud パック分類表](https://github.com/dsgarage/LiveMCP/blob/develop/docs/loopcloud-packs.md) — `data/loopcloud-packs.json` のレビュー用の写し
-- [ループ / ワンショット判定の見直し候補](https://github.com/dsgarage/LiveMCP/blob/develop/docs/loopcloud-kind-review.md) — フォルダの分類と逆になったファイル、判定に迷ったファイル
+- `docs/loopcloud-packs.md` / `docs/loopcloud-kind-review.md` — 分類表と判定の見直し候補。手元で `loopcloud-survey.js` / `loopcloud-build.js` が生成する（所有パックの一覧になるため git 管理外）

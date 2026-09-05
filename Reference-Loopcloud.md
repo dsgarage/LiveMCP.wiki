@@ -38,7 +38,7 @@ node scripts/loopcloud-build.js --limit 5
 
 ## 分類表と overrides
 
-`data/loopcloud-packs.json` はスクリプトが作る「正」で、各パックのフォルダを `loops` / `oneshots` / `skip` / `unknown` に分け、ジャンルを付けます。人の判断は **`data/loopcloud-overrides.json`** に書き、survey のたびに重ねられます。
+`data/loopcloud-packs.json` はスクリプトが作る「正」で、**git 管理外**です（所有パックとファイル名の一覧になるため。`loopcloud-kinds.json` と `docs/` のレビュー用 md も同じ）。clone した直後は survey を 1 回実行して作ります。パックの `dir` はライブラリ直下のフォルダ名だけで、build 側が `--library`（既定 `~/Library/Loopcloud/library`）と結合します。各パックのフォルダを `loops` / `oneshots` / `skip` / `unknown` に分け、ジャンルを付けます。人の判断は **`data/loopcloud-overrides.json`** に書き、survey のたびに重ねられます。
 
 ```json
 {
