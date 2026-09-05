@@ -128,7 +128,7 @@ db.packItems("FL205_Hard Drops");        // パック配下の全項目
 - 名前に BPM が無いループは DB の BPM を使います
 - `node:sqlite`（Node 22.5+）が必要です
 
-楽器タグ・キー・解析値を Drum Rack の並びやトラック分けに使う計画は Issue #28。
+楽器タグ・キー・解析値を Drum Rack の並びやトラック分けに使う計画は Issue #6。
 
 ## セット名（`set-name.js`）
 

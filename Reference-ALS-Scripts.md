@@ -48,7 +48,7 @@ node scripts/als-repair.js <プロジェクトフォルダ | .als> [--dry-run] [
 - 書き換えるのは `RelativePath` と `Path` の値だけ。`&` を含むパスは XML エスケープする
 - 見つからない参照（ユーザー自身の録音など）はレポートに残し、触らない
 
-実績: Ambient TRACK Project の 10 セット・3,755 件を向け直し（Issue #19）。
+実績: Ambient TRACK Project の 10 セット・3,755 件を向け直し。
 
 ## `als-diff.js` — 比較
 

@@ -1,6 +1,6 @@
 # Remote Script（LiveMCP_Probe）
 
-Live の Python インタプリタ内で動く検証用 Control Surface です。M4L の LiveAPI ホワイトリストを経由せず `Live` モジュールに直接触れるため、M4L で不可能な操作（ステータスバー通知、ブラウザからの読み込み、Undo のまとめ）を確かめるために作りました。本番の Remote Script 版 LiveMCP は Issue #14 で計画中です。
+Live の Python インタプリタ内で動く検証用 Control Surface です。M4L の LiveAPI ホワイトリストを経由せず `Live` モジュールに直接触れるため、M4L で不可能な操作（ステータスバー通知、ブラウザからの読み込み、Undo のまとめ）を確かめるために作りました。本番の Remote Script 版 LiveMCP は Issue #4 で計画中です。
 
 ## 導入
 

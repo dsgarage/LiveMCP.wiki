@@ -21,7 +21,7 @@ scripts/remote-probe.js ←(TCP 3361)→ Remote Script LiveMCP_Probe（Live の 
 | ステータスバー通知・ブラウザからの読み込み（将来） | Remote Script | M4L の LiveAPI ホワイトリストの外側 |
 | セットの保存 | 人間の操作 | どの経路にも API が無い。保存の判断は Live の画面で人がする |
 
-Remote Script 版への全面移行は Issue #14 で計画中です。判断の経緯は [[記録|Reports]] の「M4L ホワイトリストの壁」にあります。
+Remote Script 版への全面移行は Issue #4 で計画中です。判断の経緯は [[記録|Reports]] の「M4L ホワイトリストの壁」にあります。
 
 ## M4L 側の制約（変えられないもの）
 
